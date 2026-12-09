@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tzevet privacy policy</title>
+<meta name="claude:search" content="Home page and privacy policy of Tzevet, a desktop app that runs on the user's own computer. It explains what Google Drive access the app uses (drive.file only), where data is kept, and how to revoke access. Plain, document-style page in English with a Hebrew summary.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;700;800&family=Noto+Sans+Hebrew:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, calm, a well-set policy memo.
+   IDEA: a medicine-box label: clear blocks, nothing hidden.
+   PICTURE: a summary block with the four facts that matter.
+   COLOUR and TYPE: white, emerald #00a86b, pale pink #ffd6e0, black; Schibsted Grotesk.
+   LAYOUT: one column, summary box first, then numbered-free sections under plain headings. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#111,#eef5f1);--mut:light-dark(#4a4a4a,#b5c7bd);--em:#00a86b;--pk:light-dark(#ffd6e0,#3a1c25);--rule:light-dark(#e3e3e3,#1d3a2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk","Noto Sans Hebrew",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--em);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px)}
+header .in,main{max-width:760px;margin:0 auto}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 10px;font-weight:800;text-wrap:balance}
+header p{margin:0;font-size:18px;max-width:60ch}
+main{padding:clamp(24px,4vw,48px) max(5vw,16px) 64px}
+.sum{background:var(--pk);padding:22px 24px;margin:0 0 36px}
+.sum h2{margin-top:0}
+.sum ul{margin:0;padding-inline-start:1.2em}
+.sum li{margin:6px 0}
+h2{font-size:22px;line-height:1.2;margin:36px 0 8px;font-weight:700}
+p,li{max-width:68ch}
+code{font-size:15px;overflow-wrap:anywhere}
+.he{direction:rtl;text-align:right;border-top:4px solid var(--ink);margin-top:48px;padding-top:8px;font-family:"Noto Sans Hebrew",system-ui,sans-serif}
+.he ul{padding-inline-start:1.2em}
+footer{color:var(--mut);font-size:14px;border-top:1px solid var(--rule);margin-top:40px;padding-top:14px}
+a{color:inherit}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>Tzevet</h1>
+<p>A desktop app that runs on your own computer and helps you organize and build projects with a team of AI assistants. This page is its home page and privacy policy.</p>
+</div></header>
+<main>
+<section class="sum" aria-labelledby="s0">
+<h2 id="s0">In short</h2>
+<ul>
+<li>Tzevet runs locally on your computer. There is no Tzevet server that receives your files or your Google data.</li>
+<li>With your permission, it uses Google Drive only through the <code>drive.file</code> scope: it can see and change only files that Tzevet itself created or that you chose to open with it.</li>
+<li>Your Google sign-in token is stored encrypted on your own computer.</li>
+<li>Your data is not sold, shared, or used for advertising.</li>
+</ul>
+</section>
+
+<h2>What the app is</h2>
+<p>Tzevet is software you install and run on your own computer. Its interface opens in a local window on your machine. It connects to Google Drive only when you choose to connect it, so that project files can be saved to, and read from, your own Drive.</p>
+
+<h2>Google data the app accesses</h2>
+<p>Tzevet requests one Google permission: <code>https://www.googleapis.com/auth/drive.file</code>. This lets it create files and folders in your Drive, and read or update only those files, plus any file you explicitly pick for use with Tzevet. It cannot see the rest of your Drive, your email, your contacts, or any other Google service.</p>
+
+<h2>How the data is used</h2>
+<p>Files are read and written only to carry out actions you start in the app, such as saving a project or opening a shared project folder. Google user data is not used for advertising, is not sold, and is not transferred to anyone else, except as needed to provide the features you use, or when required by law.</p>
+
+<h2>Where data is stored</h2>
+<p>Your files stay in your own Google Drive and on your own computer. The sign-in token that lets Tzevet reach your Drive is kept on your computer in encrypted form and is never sent to the developer. The developer has no access to your Drive.</p>
+
+<h2>Limited use</h2>
+<p>Tzevet's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Removing access and deleting data</h2>
+<p>You can disconnect Google Drive inside Tzevet at any time, which deletes the stored token from your computer. You can also remove Tzevet's access from your Google Account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Files Tzevet created remain in your Drive until you delete them.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, this page will be updated. For questions, use the support email shown on the Google sign-in consent screen for Tzevet.</p>
+
+<section class="he" lang="he" aria-labelledby="s9">
+<h2 id="s9">בקצרה, בעברית</h2>
+<ul>
+<li>Tzevet היא תוכנה שרצה במחשב שלך. אין לה שרת שמקבל את הקבצים או את המידע שלך מגוגל.</li>
+<li>היא משתמשת בגוגל דרייב רק בהרשאה <code>drive.file</code>: רואה ומשנה רק קבצים שהיא עצמה יצרה, או שבחרת לפתוח בה.</li>
+<li>אישור הכניסה לגוגל נשמר מוצפן במחשב שלך בלבד.</li>
+<li>המידע שלך לא נמכר, לא מועבר לאחרים ולא משמש לפרסום. אפשר לבטל את הגישה בכל רגע, בתוכנה או בהגדרות חשבון הגוגל.</li>
+</ul>
+</section>
+
+<footer>Last updated: December 9, 2026</footer>
+</main>
+</body>
+</html>
